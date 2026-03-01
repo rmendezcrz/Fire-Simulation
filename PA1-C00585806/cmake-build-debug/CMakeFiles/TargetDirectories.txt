@@ -1,0 +1,3 @@
+C:/Users/ricar/CLionProjects/PA1-C00585806/cmake-build-debug/CMakeFiles/PA1_C00585806.dir
+C:/Users/ricar/CLionProjects/PA1-C00585806/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/ricar/CLionProjects/PA1-C00585806/cmake-build-debug/CMakeFiles/rebuild_cache.dir
